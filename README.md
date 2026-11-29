@@ -3,7 +3,7 @@
 ### Mobile Solar Tracking Robotic System
 
 <p align="center">
-  <img src="images/robot.jpg" width="700" alt="SolarTrack Rover">
+  <img src="[images/robot.jpg](https://i.ibb.co/XrR0t224/Whats-App-Image-2026-11-24-at-17-13-41.jpg)" width="700" alt="SolarTrack Rover">
 </p>
 
 <p align="center">

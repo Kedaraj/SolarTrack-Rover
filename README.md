@@ -487,18 +487,6 @@ Power Distribution
 
 ---
 
-## 📸 Project Gallery
-
-Add your project photos and videos to the repository.
-
-Example:
-
-```markdown
-![SolarTrack Rover](images/robot.jpg)
-```
-
----
-
 ## 👨‍💻 Project Contributors
 
 Add contributor information here.
@@ -523,12 +511,3 @@ If you find this project interesting, consider giving the repository a star on G
   <b>Built with Arduino, ESP32, Robotics and Renewable Energy ☀️</b>
 </p>
 ```
-
-### Before uploading to GitHub
-
-- Put your actual robot image in `images/robot.jpg`.
-- Replace `YOUR_USERNAME` in the clone command with your GitHub username.
-- Make sure the `.ino` filenames match the filenames in your repository.
-- Add your circuit images to `docs/` or `images/`.
-
-If you want, I can also prepare a **professional GitHub README with badges, animated GIF, circuit images, project screenshots, table of contents and a polished GitHub-style layout**.

@@ -357,7 +357,7 @@ SolarTrack-Rover/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/SolarTrack-Rover.git
+git clone https://github.com/KEDARAJ/SolarTrack-Rover.git
 ```
 
 ### Step 2: Open Solar Tracking Code
@@ -486,21 +486,6 @@ Power Distribution
 - Disconnect power before changing wiring.
 
 ---
-
-## 👨‍💻 Project Contributors
-
-Add contributor information here.
-
----
-
-## 📜 License
-
-This project is intended for educational, research and prototyping purposes.
-
-You may choose an open-source license such as MIT.
-
----
-
 ## ⭐ Support
 
 If you find this project interesting, consider giving the repository a star on GitHub.
